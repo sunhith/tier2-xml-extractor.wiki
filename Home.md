@@ -2,7 +2,7 @@
 * Tier2 and Eplan XML data comparison.
 * Tier2 and Eplan XML schema comparison.
 * Able to customize the compare logic for XML data & XML schema based on the element tags.
-* we can exclude certain properties from being compared for differences when comparing the XML data.
+* We can exclude certain properties from being compared for differences when comparing the XML data.
 * Validation of XML data file with its schema file.
 * We can change the XML data properties values and can write those changes to an XML file.
 
