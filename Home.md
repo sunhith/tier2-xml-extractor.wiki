@@ -284,4 +284,274 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 \<Amount\>: Unit for tier2 is kilograms but for eplan is grams <br>
 \<Amount\>: Value for tier2 is 111111 but for eplan is 1111111
 
+**2. Chemicals**
 
+**Tier2 data**
+
+```xml
+<chemicals>
+    <chemical recordid="CVTR2023MJ59L80C703L">
+        <chemName>1-undecene</chemName>
+        <casNumber>28761-27-5</casNumber>
+        <ehs>false</ehs>
+        <pure>true</pure>
+        <mixture>false</mixture>
+        <solid>false</solid>
+        <liquid>true</liquid>
+        <gas>false</gas>
+        <hazards>
+            <hazard>
+                <category>Explosive</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Flammable (gases, aerosols, liquids, or solids)</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Oxidizer (liquid, solid or gas)</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Self-reactive</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Pyrophoric (liquid or solid)</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Pyrophoric Gas</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Self-heating</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Organic peroxide</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Corrosive to metal</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Gas under pressure (compressed gas)</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>In contact with water emits flammable gas</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Combustible Dust</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Acute toxicity (any route of exposure)</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Skin corrosion or irritation</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Serious eye damage or eye irritation</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Respiratory or skin sensitization</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Germ cell mutagenicity</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Carcinogenicity</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Reproductive toxicity</category>
+                <value>true</value>
+            </hazard>
+            <hazard>
+                <category>Specific target organ toxicity(single or repeated exposure)</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Aspiration hazard</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Simple Asphyxiant</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Hazard Not Otherwise Classified</category>
+                <value>false</value>
+            </hazard>
+        </hazards>
+        <aveAmount>2222222</aveAmount>
+        <aveAmountCode>12</aveAmountCode>
+        <maxAmount>2222222222</maxAmount>
+        <maxAmountCode>14</maxAmountCode>
+        <sameAsLastYear>false</sameAsLastYear>
+        <daysOnSite>11</daysOnSite>
+        <maxAmtLargestContainer>222222</maxAmtLargestContainer>
+        <belowReportingThresholds>false</belowReportingThresholds>
+        <confidentialStorageLocs>false</confidentialStorageLocs>
+        <tradeSecret>false</tradeSecret>
+        <lastModified>2019-12-16</lastModified>
+        <storageLocations>
+            <storageLocation recordid="CLTR2023MJ59MF0C803M">
+                <locationDescription>43300 AL-225, Bay Minette, AL 36507</locationDescription>
+                <storageType>Battery</storageType>
+                <pressure>Greater than ambient pressure</pressure>
+                <temperature>Greater than ambient temperature</temperature>
+                <amount unit="kilograms">111111</amount>
+            </storageLocation>
+        </storageLocations>
+    </chemical>
+</chemicals>
+```
+
+**Eplan data**
+
+```xml
+<chemicals>
+    <chemical recordid="CVTR2023MJ59L80C703L">
+        <chemName>1-undecene</chemName>
+        <casNumber>28761-27-5</casNumber>
+        <ehs>true</ehs>
+        <pure>true</pure>
+        <mixture>false</mixture>
+        <solid>true</solid>
+        <liquid>false</liquid>
+        <gas>false</gas>
+        <hazards>
+            <hazard>
+                <category>Explosive</category>
+                <value>true</value>
+            </hazard>
+            <hazard>
+                <category>Flammable (gases, aerosols, liquids, or solids)</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Oxidizer (liquid, solid or gas)</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Self-reactive</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Pyrophoric (liquid or solid)</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Pyrophoric Gas</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Self-heating</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Organic peroxide</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Corrosive to metal</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Gas under pressure (compressed gas)</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>In contact with water emits flammable gas</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Combustible Dust</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Acute toxicity (any route of exposure)</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Skin corrosion or irritation</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Serious eye damage or eye irritation</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Respiratory or skin sensitization</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Germ cell mutagenicity</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Carcinogenicity</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Reproductive toxicity</category>
+                <value>true</value>
+            </hazard>
+            <hazard>
+                <category>Specific target organ toxicity(single or repeated exposure)</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Aspiration hazard</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Simple Asphyxiant</category>
+                <value>false</value>
+            </hazard>
+            <hazard>
+                <category>Hazard Not Otherwise Classified</category>
+                <value>false</value>
+            </hazard>
+        </hazards>
+        <aveAmount>2222222</aveAmount>
+        <aveAmountCode>12</aveAmountCode>
+        <maxAmount>2222222222</maxAmount>
+        <maxAmountCode>13</maxAmountCode>
+        <sameAsLastYear>false</sameAsLastYear>
+        <daysOnSite>11</daysOnSite>
+        <maxAmtLargestContainer>222222</maxAmtLargestContainer>
+        <belowReportingThresholds>false</belowReportingThresholds>
+        <confidentialStorageLocs>false</confidentialStorageLocs>
+        <tradeSecret>false</tradeSecret>
+        <lastModified>2019-12-16</lastModified>
+        <storageLocations>
+            <storageLocation recordid="CLTR2023MJ59MF0C803M">
+                <locationDescription>43300 AL-225, Bay Minette, AL 36507</locationDescription>
+                <storageType>Battery</storageType>
+                <pressure>Greater than ambient pressure</pressure>
+                <temperature>Greater than ambient temperature</temperature>
+                <amount unit="kilograms">111111</amount>
+            </storageLocation>
+        </storageLocations>
+    </chemical>
+</chemicals>
+```
+
+**Output:**
+
+\<Chemical\>: Ehs for tier2 is false but for eplan is true <br>
+\<Chemical\>: Solid for tier2 is false but for eplan is true <br>
+\<Chemical\>: Liquid for tier2 is true but for eplan is false <br>
+\<Hazard\>: Value for tier2 is false but for eplan is true <br>
+\<Chemical\>: MaxAmountCode for tier2 is 14 but for eplan is 13 
