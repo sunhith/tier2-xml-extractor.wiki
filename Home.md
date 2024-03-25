@@ -524,4 +524,5 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 ```
 
 **Output:**
-<StateField>: Data for tier2 is 111 but for eplan is 1112
+
+\<StateField\>: Data for tier2 is 111 but for eplan is 1112
