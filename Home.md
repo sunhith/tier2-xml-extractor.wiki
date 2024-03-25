@@ -248,17 +248,15 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 ```
 </details>
 
-**1. Amount property**
+**1. Amount Tag**
 
 **Tier2 data**
 
 ```xml
 <storageLocations>
   <storageLocation recordid="CLTR2023MJ59MF0C803M">
-    <locationDescription>43300 AL-225, Bay Minette, AL 36507</locationDescription>
-    <storageType>Battery</storageType>
-    <pressure>Greater than ambient pressure</pressure>
-    <temperature>Greater than ambient temperature</temperature>
+    .......................
+    .......................
     <amount unit="kilograms">111111</amount>
   </storageLocation>
 </storageLocations>
@@ -269,10 +267,8 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 ```xml
 <storageLocations>
   <storageLocation recordid="CLTR2023MJ59MF0C803M">
-     <locationDescription>43300 AL-225, Bay Minette, AL 36507</locationDescription>
-     <storageType>Battery</storageType>
-     <pressure>Greater than ambient pressure</pressure>
-     <temperature>Greater than ambient temperature</temperature>
+     .......................
+     .......................
      <amount unit="grams">1111111</amount>
    </storageLocation>
 </storageLocations>
@@ -284,7 +280,7 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 \<Amount\>: Unit for tier2 is kilograms but for eplan is grams <br>
 \<Amount\>: Value for tier2 is 111111 but for eplan is 1111111
 
-**2. Chemicals**
+**2. Chemicals Tag**
 
 **Tier2 data**
 
@@ -304,94 +300,10 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
                 <category>Explosive</category>
                 <value>false</value>
             </hazard>
-            <hazard>
-                <category>Flammable (gases, aerosols, liquids, or solids)</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Oxidizer (liquid, solid or gas)</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Self-reactive</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Pyrophoric (liquid or solid)</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Pyrophoric Gas</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Self-heating</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Organic peroxide</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Corrosive to metal</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Gas under pressure (compressed gas)</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>In contact with water emits flammable gas</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Combustible Dust</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Acute toxicity (any route of exposure)</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Skin corrosion or irritation</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Serious eye damage or eye irritation</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Respiratory or skin sensitization</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Germ cell mutagenicity</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Carcinogenicity</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Reproductive toxicity</category>
-                <value>true</value>
-            </hazard>
-            <hazard>
-                <category>Specific target organ toxicity(single or repeated exposure)</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Aspiration hazard</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Simple Asphyxiant</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Hazard Not Otherwise Classified</category>
-                <value>false</value>
-            </hazard>
+            ..................................
+            ..................................
+            ..................................
+            ..................................
         </hazards>
         <aveAmount>2222222</aveAmount>
         <aveAmountCode>12</aveAmountCode>
@@ -404,15 +316,9 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
         <confidentialStorageLocs>false</confidentialStorageLocs>
         <tradeSecret>false</tradeSecret>
         <lastModified>2019-12-16</lastModified>
-        <storageLocations>
-            <storageLocation recordid="CLTR2023MJ59MF0C803M">
-                <locationDescription>43300 AL-225, Bay Minette, AL 36507</locationDescription>
-                <storageType>Battery</storageType>
-                <pressure>Greater than ambient pressure</pressure>
-                <temperature>Greater than ambient temperature</temperature>
-                <amount unit="kilograms">111111</amount>
-            </storageLocation>
-        </storageLocations>
+        .......................................
+        .......................................
+        .......................................
     </chemical>
 </chemicals>
 ```
@@ -435,94 +341,9 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
                 <category>Explosive</category>
                 <value>true</value>
             </hazard>
-            <hazard>
-                <category>Flammable (gases, aerosols, liquids, or solids)</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Oxidizer (liquid, solid or gas)</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Self-reactive</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Pyrophoric (liquid or solid)</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Pyrophoric Gas</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Self-heating</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Organic peroxide</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Corrosive to metal</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Gas under pressure (compressed gas)</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>In contact with water emits flammable gas</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Combustible Dust</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Acute toxicity (any route of exposure)</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Skin corrosion or irritation</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Serious eye damage or eye irritation</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Respiratory or skin sensitization</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Germ cell mutagenicity</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Carcinogenicity</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Reproductive toxicity</category>
-                <value>true</value>
-            </hazard>
-            <hazard>
-                <category>Specific target organ toxicity(single or repeated exposure)</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Aspiration hazard</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Simple Asphyxiant</category>
-                <value>false</value>
-            </hazard>
-            <hazard>
-                <category>Hazard Not Otherwise Classified</category>
-                <value>false</value>
-            </hazard>
+            ..................................
+            ..................................
+            ..................................
         </hazards>
         <aveAmount>2222222</aveAmount>
         <aveAmountCode>12</aveAmountCode>
@@ -535,15 +356,9 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
         <confidentialStorageLocs>false</confidentialStorageLocs>
         <tradeSecret>false</tradeSecret>
         <lastModified>2019-12-16</lastModified>
-        <storageLocations>
-            <storageLocation recordid="CLTR2023MJ59MF0C803M">
-                <locationDescription>43300 AL-225, Bay Minette, AL 36507</locationDescription>
-                <storageType>Battery</storageType>
-                <pressure>Greater than ambient pressure</pressure>
-                <temperature>Greater than ambient temperature</temperature>
-                <amount unit="kilograms">111111</amount>
-            </storageLocation>
-        </storageLocations>
+        .......................................
+        .......................................
+        .......................................
     </chemical>
 </chemicals>
 ```
@@ -555,3 +370,158 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 \<Chemical\>: Liquid for tier2 is true but for eplan is false <br>
 \<Hazard\>: Value for tier2 is false but for eplan is true <br>
 \<Chemical\>: MaxAmountCode for tier2 is 14 but for eplan is 13 
+
+**3. Facilities Tag**
+
+**Tier2 data**
+
+```xml
+<facilities>
+    <facility recordid="FATR2023MJ59GM0C203F">
+        <facilityName>Test Facility Addivant USA LLC At Alabama</facilityName>
+        <streetAddress>
+            <street>43300 AL-225</street>
+            <city>Bay Minette</city>
+            <state>AL</state>
+            <zipcode>36507</zipcode>
+        </streetAddress>
+        ................
+        ................
+        ................
+    </facility>
+</facilities>
+```
+**Eplan data**
+
+```xml
+<facilities>
+    <facility recordid="FATR2023MJ59GM0C203F">
+        <facilityName>Test Facility Addivant USA LLC At Alabama</facilityName>
+        <streetAddress>
+            <street>43300 AL-225</street>
+            <city>Bay Minette</city>
+            <state>AL</state>
+            <zipcode>36507</zipcode>
+        </streetAddress>
+        ................
+        ................
+        ................
+    </facility>
+</facilities>
+```
+
+**Output:**
+
+\<Facilities\> tier2 doesn't have facility names:Test Facility Addivant USA LLC At Alabama test
+
+**Tier2 data**
+
+```xml
+<facilities>
+    <facility recordid="FATR2023MJ59GM0C203F">
+        <facilityName>Test Facility Addivant USA LLC At Alabama</facilityName>
+        ..........................
+        ..........................
+        ..........................
+    </facility>
+</facilities>
+```
+**Eplan data**
+
+```xml
+<facilities>
+    <facility recordid="FATR2023MJ59GM0C203F">
+        <facilityName>Test Facility Addivant USA LLC At Alabama Test</facilityName>
+        ..................
+        ..................
+        ..................
+    </facility>
+    <facility recordid="FATR2023MJ59GM0C203F">
+        <facilityName>Test Facility Addivant USA LLC At Alabama Test2</facilityName>
+        ..................
+        ..................
+        ..................
+    </facility>
+</facilities>
+```
+
+**Output:**
+
+\<Facilities\> tier2 doesn't have facility names:Test Facility Addivant USA LLC At Alabama Test, Test Facility Addivant USA LLC At Alabama Test2 <br>
+\<Facilities\> tier2 have additional facility names: Test Facility Addivant USA LLC At Alabama
+
+**4. Streetaddress Tag**
+
+**Tier2 data**
+
+```xml
+<streetAddress>
+    <street>43300 AL-225</street>
+    <city>Bay Minette</city>
+    <state>AL</state>
+    <zipcode>36507</zipcode>
+</streetAddress>
+```
+**Eplan data**
+
+```xml
+<streetAddress>
+    <street>43300 AL-225</street>
+    <city>Bay Minette</city>
+    <state>TX</state>
+    <zipcode>75080</zipcode>
+</streetAddress>
+```
+
+**Output:**
+
+\<StreetAddress\>: State for tier2 is AL but for eplan is TX <br>
+\<StreetAddress\>: Zipcode for tier2 is 36507 but for eplan is 75080
+
+**5. latLong Tag**
+
+**Tier2 data**
+
+```xml
+<latLong>
+    <latitude>30.856493</latitude>
+    <longitude>-87.865187</longitude>
+</latLong>
+```
+**Eplan data**
+
+```xml
+<latLong>
+    <latitude>33.856493</latitude>
+    <longitude>-77.865187</longitude>
+</latLong>
+```
+
+**Output:**
+
+\<LatLong\>: Latitude for tier2 is 30.856493 but for eplan is 33.856493 <br>
+\<LatLong\>: Longitude for tier2 is -87.865187 but for eplan is -77.865187
+
+**6. stateField Tag**
+
+**Tier2 data**
+
+```xml
+<stateField required="true">
+    <label>Master ID Number</label>
+    <t2sFieldname>State05Text</t2sFieldname>
+    <data>111</data>
+</stateField>
+```
+**Eplan data**
+
+```xml
+<stateField required="true">
+    <label>Master ID Number</label>
+    <t2sFieldname>State05Text</t2sFieldname>
+    <data>1112</data>
+</stateField>
+```
+
+**Output:**
+<StateField>: Data for tier2 is 111 but for eplan is 1112
