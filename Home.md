@@ -782,7 +782,7 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 ```
 </details>
 
-1. 
+1. Attribute 
 **Tier2 schema**
 
 ```xml
@@ -846,3 +846,62 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 \<ComplexType\> tier2 <sequence> schema differs from eplan for \<Element name =dataset\> <br>
 \<ComplexType\> Tier2 have an additional attributes: reportyear for \<Element name =dataset\> <br>
 \<ComplexType\> Tier2 doesn't have an attributes: year for \<Element name =dataset\>
+
+**2. Sequence**
+
+**Tier2 schema**
+
+```xml
+
+```
+**Eplan schema**
+
+```xml
+<xs:element name="epcraTier2Dataset">
+    <xs:complexType>
+        <xs:sequence>
+            <xs:element name="dataset">
+                <xs:complexType>
+                    <xs:sequence>
+                        ..........................
+                        ..........................
+                        <xs:element name="contacts">
+                            <xs:complexType>
+                                <xs:sequence>
+                                    <xs:element name="contact">
+                                        <xs:complexType>
+                                            <xs:sequence>
+                                                ................................
+                                                ................................
+                                                <xs:element name="mailingAddress">
+                                                    <xs:complexType>
+                                                        <xs:sequence>
+                                                            <xs:element name="street" />
+                                                            <xs:element name="city" />
+                                                            <xs:element name="state" />
+                                                            <xs:element name="zipcode" />
+                                                            <xs:element name="country" />
+                                                        </xs:sequence>
+                                                    </xs:complexType>
+                                                </xs:element>
+                                                ...............................................
+                                                ...............................................
+                                            </xs:sequence>
+                                            <xs:attribute name="recordid" type="xs:string" use="required" />
+                                        </xs:complexType>
+                                    </xs:element>
+                                </xs:sequence>
+                            </xs:complexType>
+                        </xs:element>
+                    </xs:sequence>
+                    <xs:attribute name="reportyear" type="xs:unsignedShort" use="required" />
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+        <xs:attribute name="version" type="xs:string" use="required" />
+    </xs:complexType>
+</xs:element>
+</xs:schema>
+```
+
+**Output:**
