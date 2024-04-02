@@ -852,7 +852,51 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 **Tier2 schema**
 
 ```xml
-
+<xs:element name="epcraTier2Dataset">
+    <xs:complexType>
+        <xs:sequence>
+            <xs:element name="dataset">
+                <xs:complexType>
+                    <xs:sequence>
+                        ..........................
+                        ..........................
+                        <xs:element name="contacts">
+                            <xs:complexType>
+                                <xs:sequence>
+                                    <xs:element name="contact">
+                                        <xs:complexType>
+                                            <xs:sequence>
+                                                ................................
+                                                ................................
+                                                <xs:element name="mailingAddress">
+                                                    <xs:complexType>
+                                                        <xs:sequence>
+                                                            <xs:element name="street" type="xs:string" />
+                                                            <xs:element name="city"type="xs:string" />
+                                                            <xs:element name="state" type="xs:string" />
+                                                            <xs:element name="zipcode" type="xs:string" />
+                                                            <xs:element name="country" type="xs:string" />
+                                                        </xs:sequence>
+                                                    </xs:complexType>
+                                                </xs:element>
+                                                ...............................................
+                                                ...............................................
+                                            </xs:sequence>
+                                            <xs:attribute name="recordid" type="xs:string" use="required" />
+                                        </xs:complexType>
+                                    </xs:element>
+                                </xs:sequence>
+                            </xs:complexType>
+                        </xs:element>
+                    </xs:sequence>
+                    <xs:attribute name="reportyear" type="xs:unsignedShort" use="required" />
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+        <xs:attribute name="version" type="xs:string" use="required" />
+    </xs:complexType>
+</xs:element>
+</xs:schema>
 ```
 **Eplan schema**
 
@@ -905,3 +949,20 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 ```
 
 **Output:**
+
+\<Element\> complexType of tier2 is different from eplan for \<Element name= epcraTier2Dataset\> <br>
+\<ComplexType\> tier2 \<sequence\> schema differs from eplan for \<Element name =epcraTier2Dataset\> <br>
+\<Element\> complexType of tier2 is different from eplan for \<Element name= dataset\> <br>
+\<ComplexType\> tier2 \<sequence\> schema differs from eplan for \<Element name =dataset\> <br>
+\<Element\> complexType of tier2 is different from eplan for \<Element name= contacts\> <br>
+\<ComplexType\> tier2 \<sequence\> schema differs from eplan for \<Element name =contacts\> <br>
+\<Element\> complexType of tier2 is different from eplan for \<Element name= contact\> <br>
+\<ComplexType\> tier2 \<sequence\> schema differs from eplan for \<Element name =contact\> <br>
+\<Element\> complexType of tier2 is different from eplan for \<Element name= mailingAddress\> <br>
+\<ComplexType\> tier2 \<sequence\> schema differs from eplan for \<Element name =mailingAddress\> <br>
+\<Sequence\> Tier2 has an Element type as xs:string but eplan has an Element type as null for \<Element name =country\> <br>
+\<Sequence\> Tier2 has an Element type as xs:unsignedInt but eplan has an Element type as null for \<Element name =zipcode\> <br>
+\<Sequence\> Tier2 has an Element type as xs:string but eplan has an Element type as null for \<Element name =state\> <br>
+\<Sequence\> Tier2 has an Element type as xs:string but eplan has an Element type as null for \<Element name =city\> <br>
+\<Sequence\> Tier2 has an Element type as xs:string but eplan has an Element type as null for \<Element name =street\> <br>
+
