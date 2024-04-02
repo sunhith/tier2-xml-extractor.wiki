@@ -526,3 +526,323 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 **Output:**
 
 \<StateField\>: Data for tier2 is 111 but for eplan is 1112
+
+**XML Schema Compare Results:**
+<details>
+  <summary>Sample XML schema</summary>
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with Liquid Technologies Online Tools 1.0 (https://www.liquid-technologies.com) -->
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="https://cameo.noaa.gov/epcra_tier2/data_standard/v1" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="epcraTier2Dataset">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="dataset">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="facilities">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element maxOccurs="unbounded" name="facility">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="facilityName" type="xs:string" />
+                                                    <xs:element name="streetAddress">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="street" type="xs:string" />
+                                                                <xs:element name="city" type="xs:string" />
+                                                                <xs:element name="state" type="xs:string" />
+                                                                <xs:element name="zipcode" type="xs:unsignedShort" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="mailingAddress">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="street" />
+                                                                <xs:element name="city" />
+                                                                <xs:element name="state" />
+                                                                <xs:element name="zipcode" />
+                                                                <xs:element name="country" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="county" type="xs:string" />
+                                                    <xs:element name="fireDistrict" />
+                                                    <xs:element name="latLong">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="latitude" type="xs:decimal" />
+                                                                <xs:element name="longitude" type="xs:decimal" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="department" />
+                                                    <xs:element name="notes" />
+                                                    <xs:element name="sitePlanAttached" type="xs:boolean" />
+                                                    <xs:element name="siteCoordAbbrevAttached" type="xs:boolean" />
+                                                    <xs:element name="dikeDescriptionAttached" type="xs:boolean" />
+                                                    <xs:element name="facilityInfoSameAsLastYear" type="xs:boolean" />
+                                                    <xs:element name="nameAndTitleOfCertifier" type="xs:string" />
+                                                    <xs:element name="dateSigned" type="xs:date" />
+                                                    <xs:element name="feesTotal" type="xs:decimal" />
+                                                    <xs:element name="manned" type="xs:boolean" />
+                                                    <xs:element name="maxNumOccupants" type="xs:unsignedByte" />
+                                                    <xs:element name="subjectToChemAccidentPrevention" type="xs:boolean" />
+                                                    <xs:element name="subjectToEmergencyPlanning" type="xs:boolean" />
+                                                    <xs:element name="stateFields">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element maxOccurs="unbounded" name="stateField">
+                                                                    <xs:complexType>
+                                                                        <xs:sequence>
+                                                                            <xs:element name="label" type="xs:string" />
+                                                                            <xs:element name="t2sFieldname" type="xs:string" />
+                                                                            <xs:element name="data" type="xs:string" />
+                                                                        </xs:sequence>
+                                                                        <xs:attribute name="required" type="xs:boolean" use="required" />
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="lastModified" type="xs:date" />
+                                                    <xs:element name="contactIds">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="contactId">
+                                                                    <xs:complexType>
+                                                                        <xs:simpleContent>
+                                                                            <xs:extension base="xs:string">
+                                                                                <xs:attribute name="linki" type="xs:string" use="required" />
+                                                                            </xs:extension>
+                                                                        </xs:simpleContent>
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="chemicals">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="chemical">
+                                                                    <xs:complexType>
+                                                                        <xs:sequence>
+                                                                            <xs:element name="chemName" type="xs:string" />
+                                                                            <xs:element name="casNumber" type="xs:string" />
+                                                                            <xs:element name="ehs" type="xs:boolean" />
+                                                                            <xs:element name="pure" type="xs:boolean" />
+                                                                            <xs:element name="mixture" type="xs:boolean" />
+                                                                            <xs:element name="solid" type="xs:boolean" />
+                                                                            <xs:element name="liquid" type="xs:boolean" />
+                                                                            <xs:element name="gas" type="xs:boolean" />
+                                                                            <xs:element name="hazards">
+                                                                                <xs:complexType>
+                                                                                    <xs:sequence>
+                                                                                        <xs:element maxOccurs="unbounded" name="hazard">
+                                                                                            <xs:complexType>
+                                                                                                <xs:sequence>
+                                                                                                    <xs:element name="category" type="xs:string" />
+                                                                                                    <xs:element name="value" type="xs:boolean" />
+                                                                                                </xs:sequence>
+                                                                                            </xs:complexType>
+                                                                                        </xs:element>
+                                                                                    </xs:sequence>
+                                                                                </xs:complexType>
+                                                                            </xs:element>
+                                                                            <xs:element name="aveAmount" type="xs:unsignedInt" />
+                                                                            <xs:element name="aveAmountCode" type="xs:unsignedByte" />
+                                                                            <xs:element name="maxAmount" type="xs:unsignedInt" />
+                                                                            <xs:element name="maxAmountCode" type="xs:unsignedByte" />
+                                                                            <xs:element name="sameAsLastYear" type="xs:boolean" />
+                                                                            <xs:element name="daysOnSite" type="xs:unsignedByte" />
+                                                                            <xs:element name="maxAmtLargestContainer" type="xs:unsignedInt" />
+                                                                            <xs:element name="belowReportingThresholds" type="xs:boolean" />
+                                                                            <xs:element name="confidentialStorageLocs" type="xs:boolean" />
+                                                                            <xs:element name="tradeSecret" type="xs:boolean" />
+                                                                            <xs:element name="lastModified" type="xs:date" />
+                                                                            <xs:element name="storageLocations">
+                                                                                <xs:complexType>
+                                                                                    <xs:sequence>
+                                                                                        <xs:element name="storageLocation">
+                                                                                            <xs:complexType>
+                                                                                                <xs:sequence>
+                                                                                                    <xs:element name="locationDescription" type="xs:string" />
+                                                                                                    <xs:element name="storageType" type="xs:string" />
+                                                                                                    <xs:element name="pressure" type="xs:string" />
+                                                                                                    <xs:element name="temperature" type="xs:string" />
+                                                                                                    <xs:element name="amount">
+                                                                                                        <xs:complexType>
+                                                                                                            <xs:simpleContent>
+                                                                                                                <xs:extension base="xs:unsignedInt">
+                                                                                                                    <xs:attribute name="unit" type="xs:string" use="required" />
+                                                                                                                </xs:extension>
+                                                                                                            </xs:simpleContent>
+                                                                                                        </xs:complexType>
+                                                                                                    </xs:element>
+                                                                                                </xs:sequence>
+                                                                                                <xs:attribute name="recordid" type="xs:string" use="required" />
+                                                                                            </xs:complexType>
+                                                                                        </xs:element>
+                                                                                    </xs:sequence>
+                                                                                </xs:complexType>
+                                                                            </xs:element>
+                                                                        </xs:sequence>
+                                                                        <xs:attribute name="recordid" type="xs:string" use="required" />
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="facilityIds">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element maxOccurs="unbounded" name="facilityId">
+                                                                    <xs:complexType>
+                                                                        <xs:sequence>
+                                                                            <xs:element name="id" type="xs:string" />
+                                                                            <xs:element minOccurs="0" name="description" type="xs:string" />
+                                                                        </xs:sequence>
+                                                                        <xs:attribute name="recordid" type="xs:string" use="required" />
+                                                                        <xs:attribute name="type" type="xs:string" use="required" />
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                                <xs:attribute name="recordid" type="xs:string" use="required" />
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="contacts">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="contact">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="firstName" type="xs:string" />
+                                                    <xs:element name="lastName" type="xs:string" />
+                                                    <xs:element name="title" type="xs:string" />
+                                                    <xs:element name="email" type="xs:string" />
+                                                    <xs:element name="mailingAddress">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="street" type="xs:string" />
+                                                                <xs:element name="city" type="xs:string" />
+                                                                <xs:element name="state" type="xs:string" />
+                                                                <xs:element name="zipcode" type="xs:unsignedInt" />
+                                                                <xs:element name="country" type="xs:string" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="contactTypes">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element maxOccurs="unbounded" name="contactType" type="xs:string" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="phones">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element maxOccurs="unbounded" name="phone">
+                                                                    <xs:complexType>
+                                                                        <xs:sequence>
+                                                                            <xs:element name="phoneNumber" type="xs:string" />
+                                                                            <xs:element name="phoneType" type="xs:string" />
+                                                                        </xs:sequence>
+                                                                        <xs:attribute name="recordid" type="xs:string" use="required" />
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="lastModified" type="xs:date" />
+                                                </xs:sequence>
+                                                <xs:attribute name="recordid" type="xs:string" use="required" />
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="reportyear" type="xs:unsignedShort" use="required" />
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+            <xs:attribute name="version" type="xs:string" use="required" />
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
+```
+</details>
+
+1. 
+**Tier2 schema**
+
+```xml
+<xs:element name="epcraTier2Dataset">
+    <xs:complexType>
+        <xs:sequence>
+            <xs:element name="dataset">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="facilities">
+                            ......................
+                            ......................
+                        </xs:element>
+                        <xs:element name="contacts">
+                             ....................
+                             ....................
+                        </xs:element>
+                    </xs:sequence>
+                    <xs:attribute name="reportyear" type="xs:unsignedShort" use="required" />
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+        <xs:attribute name="version" type="xs:string" use="required" />
+    </xs:complexType>
+</xs:element>
+</xs:schema>
+```
+**Eplan schema**
+
+```xml
+<xs:element name="epcraTier2Dataset">
+    <xs:complexType>
+        <xs:sequence>
+            <xs:element name="dataset">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="facilities">
+                            ......................
+                            ......................
+                        </xs:element>
+                        <xs:element name="contacts">
+                             ....................
+                             ....................
+                        </xs:element>
+                    </xs:sequence>
+                    <xs:attribute name="year" type="xs:unsignedShort" use="required" />
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+        <xs:attribute name="version" type="xs:string" use="required" />
+    </xs:complexType>
+</xs:element>
+</xs:schema>
+```
+
+**Output:**
+
+\<Element\> complexType of tier2 is different from eplan for \<Element name= epcraTier2Dataset\> <br>
+\<ComplexType\> tier2 <sequence> schema differs from eplan for \<Element name =epcraTier2Dataset\> <br>
+\<Element\> complexType of tier2 is different from eplan for \<Element name= dataset\> <br>
+\<ComplexType\> tier2 <sequence> schema differs from eplan for \<Element name =dataset\> <br>
+\<ComplexType\> Tier2 have an additional attributes: reportyear for \<Element name =dataset\> <br>
+\<ComplexType\> Tier2 doesn't have an attributes: year for \<Element name =dataset\>
