@@ -966,3 +966,970 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 \<Sequence\> Tier2 has an Element type as xs:string but eplan has an Element type as null for \<Element name =city\> <br>
 \<Sequence\> Tier2 has an Element type as xs:string but eplan has an Element type as null for \<Element name =street\> <br>
 
+
+**North Carolina Tier2 and Eplan test Data:**
+
+<details>
+  <summary>Tier2 XML data</summary>
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<epcraTier2Dataset xmlns="https://cameo.noaa.gov/epcra_tier2/data_standard/v1" version="1.0.0">
+    <dataset reportyear="2022">
+        <facilities>
+            <facility recordid="FATR2022MJ1YFW066ZXK">
+                <facilityName>Test Facility At North Carolina</facilityName>
+                <streetAddress>
+                    <street>6101 Orr Rd</street>
+                    <city>Charlotte</city>
+                    <state>NC</state>
+                    <zipcode>28213</zipcode>
+                </streetAddress>
+                <mailingAddress>
+                    <street></street>
+                    <city></city>
+                    <state></state>
+                    <zipcode></zipcode>
+                    <country></country>
+                </mailingAddress>
+                <county>Mecklenburg</county>
+                <fireDistrict></fireDistrict>
+                <latLong>
+                    <latitude>35.261563</latitude>
+                    <longitude>-80.761277</longitude>
+                </latLong>
+                <department></department>
+                <notes></notes>
+                <sitePlanAttached>false</sitePlanAttached>
+                <siteCoordAbbrevAttached>false</siteCoordAbbrevAttached>
+                <dikeDescriptionAttached>false</dikeDescriptionAttached>
+                <facilityInfoSameAsLastYear>false</facilityInfoSameAsLastYear>
+                <nameAndTitleOfCertifier>Qian</nameAndTitleOfCertifier>
+                <dateSigned>2023-01-02</dateSigned>
+                <feesTotal></feesTotal>
+                <manned>true</manned>
+                <maxNumOccupants>12</maxNumOccupants>
+                <subjectToChemAccidentPrevention>false</subjectToChemAccidentPrevention>
+                <subjectToEmergencyPlanning>false</subjectToEmergencyPlanning>
+                <lastModified>2024-04-01</lastModified>
+                <contactIds>
+                    <contactId linkId="CKTR2022MJ1YJU06AZXP">CTTR2022P5EF3C0002KT</contactId>
+                </contactIds>
+                <chemicals>
+                    <chemical recordid="CVTR2022MJ1YJX06BZXQ">
+                        <chemName>METHACROLEIN DIACETATE</chemName>
+                        <casNumber>10476-95-6</casNumber>
+                        <ehs>true</ehs>
+                        <pure>true</pure>
+                        <mixture>false</mixture>
+                        <solid>false</solid>
+                        <liquid>true</liquid>
+                        <gas>false</gas>
+                        <hazards>
+                            <hazard>
+                                <category>Explosive</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Flammable (gases, aerosols, liquids, or solids)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Oxidizer (liquid, solid or gas)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Self-reactive</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Pyrophoric (liquid or solid)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Pyrophoric Gas</category>
+                                <value>true</value>
+                            </hazard>
+                            <hazard>
+                                <category>Self-heating</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Organic peroxide</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Corrosive to metal</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Gas under pressure (compressed gas)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>In contact with water emits flammable gas</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Combustible Dust</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Acute toxicity (any route of exposure)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Skin corrosion or irritation</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Serious eye damage or eye irritation</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Respiratory or skin sensitization</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Germ cell mutagenicity</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Carcinogenicity</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Reproductive toxicity</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Specific target organ toxicity(single or repeated exposure)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Aspiration hazard</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Simple Asphyxiant</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Hazard Not Otherwise Classified</category>
+                                <value>false</value>
+                            </hazard>
+                        </hazards>
+                        <aveAmount>234</aveAmount>
+                        <aveAmountCode>02</aveAmountCode>
+                        <maxAmount>234</maxAmount>
+                        <maxAmountCode>02</maxAmountCode>
+                        <sameAsLastYear>false</sameAsLastYear>
+                        <daysOnSite>11</daysOnSite>
+                        <maxAmtLargestContainer>234</maxAmtLargestContainer>
+                        <belowReportingThresholds>false</belowReportingThresholds>
+                        <confidentialStorageLocs>false</confidentialStorageLocs>
+                        <tradeSecret>false</tradeSecret>
+                        <lastModified>2019-12-15</lastModified>
+                        <storageLocations>
+                            <storageLocation recordid="CLTR2022MJ1YM106CZXR">
+                                <locationDescription>6101 Orr Rd, Charlotte, NC 28213</locationDescription>
+                                <storageType>Can</storageType>
+                                <pressure>Ambient pressure</pressure>
+                                <temperature>Ambient temperature</temperature>
+                                <amount unit="pounds">123</amount>
+                            </storageLocation>
+                        </storageLocations>
+                    </chemical>
+                </chemicals>
+                <facilityIds>
+                    <facilityId recordid="FDTR2022MJ1YFW067ZXL" type="D-U-N-S">
+                        <id>N/A</id>
+                    </facilityId>
+                    <facilityId recordid="FDTR2022MJ1YFW068ZXM" type="NAICS">
+                        <id>111920</id>
+                        <description>Cotton Farming</description>
+                    </facilityId>
+                </facilityIds>
+            </facility>
+        </facilities>
+        <contacts>
+            <contact recordid="CTTR2022P5EF3C0002KT">
+                <firstName>Wang</firstName>
+                <lastName>Qian</lastName>
+                <title>Manager</title>
+                <email>Qian.Wang@utdallas.edu</email>
+                <mailingAddress>
+                    <street>537 Johansen Expy</street>
+                    <city>Fairbanks</city>
+                    <state>AK</state>
+                    <zipcode>99701</zipcode>
+                    <country>USA</country>
+                </mailingAddress>
+                <contactTypes>
+                    <contactType>Owner / Operator</contactType>
+                    <contactType>Emergency Contact</contactType>
+                    <contactType>Tier II Information Contact</contactType>
+                </contactTypes>
+                <phones>
+                    <phone recordid="PHTR2022P5EF3C0007MW">
+                        <phoneNumber>907-451-9900</phoneNumber>
+                        <phoneType>Mobile - Cell</phoneType>
+                    </phone>
+                    <phone recordid="PHTR2022P5EF3C0008MW">
+                        <phoneNumber>907-451-9901</phoneNumber>
+                        <phoneType>24-hour</phoneType>
+                    </phone>
+                </phones>
+                <lastModified>2019-12-19</lastModified>
+            </contact>
+        </contacts>
+    </dataset>
+</epcraTier2Dataset>
+```
+</details>
+
+<details>
+  <summary>Eplan XML data</summary>
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<epcraTier2Dataset version="1.0.0" xmlns="https://cameo.noaa.gov/epcra_tier2/data_standard/v1">
+    <dataset reportyear="2022">
+        <facilities>
+            <facility recordid="FATR2022S4ZKZP0001UP">
+                <facilityName>Test Facility At North Carolina</facilityName>
+                <streetAddress>
+                    <street>6101 Orr Rd</street>
+                    <city>Charlotte</city>
+                    <state>NC</state>
+                    <zipcode>28213</zipcode>
+                </streetAddress>
+                <mailingAddress>
+                    <street/>
+                    <city/>
+                    <state/>
+                    <zipcode/>
+                    <country>USA</country>
+                </mailingAddress>
+                <county>Mecklenburg</county>
+                <latLong>
+                    <latitude>35.261563</latitude>
+                    <longitude>-80.761277</longitude>
+                </latLong>
+                <sitePlanAttached>false</sitePlanAttached>
+                <siteCoordAbbrevAttached>false</siteCoordAbbrevAttached>
+                <dikeDescriptionAttached>false</dikeDescriptionAttached>
+                <facilityInfoSameAsLastYear>false</facilityInfoSameAsLastYear>
+                <nameAndTitleOfCertifier>Qian</nameAndTitleOfCertifier>
+                <feesTotal/>
+                <dateSigned>2024-04-01</dateSigned>
+                <manned>true</manned>
+                <maxNumOccupants>12</maxNumOccupants>
+                <subjectToChemAccidentPrevention>false</subjectToChemAccidentPrevention>
+                <subjectToEmergencyPlanning>false</subjectToEmergencyPlanning>
+                <lastModified>2024-04-01</lastModified>
+                <contactIds>
+                    <contactId linkId="CKTR2022S4ZKZP0001U9">CTTR2022S4ZKZP0001U9</contactId>
+                    <contactId linkId="CKTR2022S4ZKZP0002U9">CTTR2022S4ZKZP0002U9</contactId>
+                    <contactId linkId="CKTR2022S4ZKZP0003U9">CTTR2022S4ZKZP0003U9</contactId>
+                </contactIds>
+                <chemicals>
+                    <chemical recordid="CVTR2022S4ZKZP0001VD">
+                        <chemName>METHACROLEIN DIACETATE</chemName>
+                        <casNumber>10476956</casNumber>
+                        <ehs>true</ehs>
+                        <pure>true</pure>
+                        <mixture>false</mixture>
+                        <solid>false</solid>
+                        <liquid>true</liquid>
+                        <gas>false</gas>
+                        <hazards>
+                            <hazard>
+                                <category>Explosive</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Flammable (gases, aerosols, liquids, or solids)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Oxidizer (liquid, solid or gas)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Self-reactive</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Pyrophoric (liquid or solid)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Pyrophoric Gas</category>
+                                <value>true</value>
+                            </hazard>
+                            <hazard>
+                                <category>Self-heating</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Organic peroxide</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Corrosive to metal</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Gas under pressure (compressed gas)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>In contact with water emits flammable gas</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Combustible Dust</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Acute toxicity (any route of exposure)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Skin corrosion or irritation</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Serious eye damage or eye irritation</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Respiratory or skin sensitization</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Germ cell mutagenicity</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Carcinogenicity</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Reproductive toxicity</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Specific target organ toxicity(single or repeated exposure)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Aspiration hazard</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Simple Asphyxiant</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Hazard Not Otherwise Classified</category>
+                                <value>false</value>
+                            </hazard>
+                        </hazards>
+                        <aveAmount>234.0</aveAmount>
+                        <aveAmountCode>02</aveAmountCode>
+                        <maxAmount>234.0</maxAmount>
+                        <maxAmountCode>02</maxAmountCode>
+                        <sameAsLastYear>false</sameAsLastYear>
+                        <daysOnSite>11</daysOnSite>
+                        <maxAmtLargestContainer>234.0</maxAmtLargestContainer>
+                        <belowReportingThresholds>true</belowReportingThresholds>
+                        <confidentialStorageLocs>false</confidentialStorageLocs>
+                        <tradeSecret>false</tradeSecret>
+                        <lastModified>2024-04-01</lastModified>
+                        <storageLocations>
+                            <storageLocation recordid="CLTR2022S4ZKZP0001VE">
+                                <locationDescription>6101 Orr Rd, Charlotte, NC 28213</locationDescription>
+                                <storageType>Can</storageType>
+                                <pressure>Ambient pressure</pressure>
+                                <temperature>Ambient temperature</temperature>
+                                <amount unit="pounds">123.0</amount>
+                            </storageLocation>
+                        </storageLocations>
+                    </chemical>
+                </chemicals>
+                <facilityIds>
+                    <facilityId recordid="FDTR2022S4ZKZP0001VZ" type="NAICS">
+                        <id>111920</id>
+                        <description>Cotton Farming</description>
+                    </facilityId>
+                    <facilityId recordid="FDTR2022S4ZKZP0002VZ" type="D-U-N-S">
+                        <id>N/A</id>
+                        <description/>
+                    </facilityId>
+                </facilityIds>
+            </facility>
+        </facilities>
+        <contacts>
+            <contact recordid="CTTR2022S4ZKZP0002U9">
+                <firstName>Wang</firstName>
+                <lastName>Qian</lastName>
+                <title>Manager</title>
+                <email>Qian.Wang@utdallas.edu</email>
+                <mailingAddress>
+                    <street>537 Johansen Expy</street>
+                    <city>Fairbanks</city>
+                    <state>AK</state>
+                    <zipcode>99701</zipcode>
+                    <country>USA</country>
+                </mailingAddress>
+                <contactTypes>
+                    <contactType>Owner / Operator</contactType>
+                </contactTypes>
+                <lastModified>2024-04-01</lastModified>
+                <phones>
+                    <phone recordid="PHTR2022S4ZKZP0004V4">
+                        <phoneNumber>907-451-9901</phoneNumber>
+                        <phoneType>24-hour</phoneType>
+                    </phone>
+                    <phone recordid="PHTR2022S4ZKZP0005V4">
+                        <phoneNumber>907-451-9900</phoneNumber>
+                        <phoneType>Mobile - Cell</phoneType>
+                    </phone>
+                </phones>
+            </contact>
+            <contact recordid="CTTR2022S4ZKZP0001U9">
+                <firstName>Wang</firstName>
+                <lastName>Qian</lastName>
+                <title>Manager</title>
+                <email>Qian.Wang@utdallas.edu</email>
+                <mailingAddress>
+                    <street>537 Johansen Expy</street>
+                    <city>Fairbanks</city>
+                    <state>AK</state>
+                    <zipcode>99701</zipcode>
+                    <country>USA</country>
+                </mailingAddress>
+                <contactTypes>
+                    <contactType>Emergency Contact</contactType>
+                </contactTypes>
+                <lastModified>2024-04-01</lastModified>
+                <phones>
+                    <phone recordid="PHTR2022S4ZKZP0006V7">
+                        <phoneNumber>907-451-9901</phoneNumber>
+                        <phoneType>24-hour</phoneType>
+                    </phone>
+                    <phone recordid="PHTR2022S4ZKZP0007V8">
+                        <phoneNumber>907-451-9900</phoneNumber>
+                        <phoneType>Mobile - Cell</phoneType>
+                    </phone>
+                </phones>
+            </contact>
+            <contact recordid="CTTR2022S4ZKZP0003U9">
+                <firstName>Wang</firstName>
+                <lastName>Qian</lastName>
+                <title>Manager</title>
+                <email>Qian.Wang@utdallas.edu</email>
+                <mailingAddress>
+                    <street>537 Johansen Expy</street>
+                    <city>Fairbanks</city>
+                    <state>AK</state>
+                    <zipcode>99701</zipcode>
+                    <country>USA</country>
+                </mailingAddress>
+                <contactTypes>
+                    <contactType>Tier II Information Contact</contactType>
+                </contactTypes>
+                <lastModified>2024-04-01</lastModified>
+                <phones>
+                    <phone recordid="PHTR2022S4ZKZP0008WA">
+                        <phoneNumber>907-451-9901</phoneNumber>
+                        <phoneType>24-hour</phoneType>
+                    </phone>
+                    <phone recordid="PHTR2022S4ZKZP0009WA">
+                        <phoneNumber>907-451-9900</phoneNumber>
+                        <phoneType>Mobile - Cell</phoneType>
+                    </phone>
+                </phones>
+            </contact>
+        </contacts>
+    </dataset>
+</epcraTier2Dataset>
+
+```
+</details>
+
+<details>
+  <summary>Tier2 XML Schema</summary>
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with Liquid Technologies Online Tools 1.0 (https://www.liquid-technologies.com) -->
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="https://cameo.noaa.gov/epcra_tier2/data_standard/v1" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="epcraTier2Dataset">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="dataset">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="facilities">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="facility">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="facilityName" type="xs:string" />
+                                                    <xs:element name="streetAddress">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="street" type="xs:string" />
+                                                                <xs:element name="city" type="xs:string" />
+                                                                <xs:element name="state" type="xs:string" />
+                                                                <xs:element name="zipcode" type="xs:unsignedShort" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="mailingAddress">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="street" />
+                                                                <xs:element name="city" />
+                                                                <xs:element name="state" />
+                                                                <xs:element name="zipcode" />
+                                                                <xs:element name="country" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="county" type="xs:string" />
+                                                    <xs:element name="fireDistrict" />
+                                                    <xs:element name="latLong">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="latitude" type="xs:decimal" />
+                                                                <xs:element name="longitude" type="xs:decimal" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="department" />
+                                                    <xs:element name="notes" />
+                                                    <xs:element name="sitePlanAttached" type="xs:boolean" />
+                                                    <xs:element name="siteCoordAbbrevAttached" type="xs:boolean" />
+                                                    <xs:element name="dikeDescriptionAttached" type="xs:boolean" />
+                                                    <xs:element name="facilityInfoSameAsLastYear" type="xs:boolean" />
+                                                    <xs:element name="nameAndTitleOfCertifier" type="xs:string" />
+                                                    <xs:element name="dateSigned" type="xs:date" />
+                                                    <xs:element name="feesTotal" />
+                                                    <xs:element name="manned" type="xs:boolean" />
+                                                    <xs:element name="maxNumOccupants" type="xs:unsignedByte" />
+                                                    <xs:element name="subjectToChemAccidentPrevention" type="xs:boolean" />
+                                                    <xs:element name="subjectToEmergencyPlanning" type="xs:boolean" />
+                                                    <xs:element name="lastModified" type="xs:date" />
+                                                    <xs:element name="contactIds">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="contactId">
+                                                                    <xs:complexType>
+                                                                        <xs:simpleContent>
+                                                                            <xs:extension base="xs:string">
+                                                                                <xs:attribute name="linkId" type="xs:string" use="required" />
+                                                                            </xs:extension>
+                                                                        </xs:simpleContent>
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="chemicals">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="chemical">
+                                                                    <xs:complexType>
+                                                                        <xs:sequence>
+                                                                            <xs:element name="chemName" type="xs:string" />
+                                                                            <xs:element name="casNumber" type="xs:string" />
+                                                                            <xs:element name="ehs" type="xs:boolean" />
+                                                                            <xs:element name="pure" type="xs:boolean" />
+                                                                            <xs:element name="mixture" type="xs:boolean" />
+                                                                            <xs:element name="solid" type="xs:boolean" />
+                                                                            <xs:element name="liquid" type="xs:boolean" />
+                                                                            <xs:element name="gas" type="xs:boolean" />
+                                                                            <xs:element name="hazards">
+                                                                                <xs:complexType>
+                                                                                    <xs:sequence>
+                                                                                        <xs:element maxOccurs="unbounded" name="hazard">
+                                                                                            <xs:complexType>
+                                                                                                <xs:sequence>
+                                                                                                    <xs:element name="category" type="xs:string" />
+                                                                                                    <xs:element name="value" type="xs:boolean" />
+                                                                                                </xs:sequence>
+                                                                                            </xs:complexType>
+                                                                                        </xs:element>
+                                                                                    </xs:sequence>
+                                                                                </xs:complexType>
+                                                                            </xs:element>
+                                                                            <xs:element name="aveAmount" type="xs:unsignedByte" />
+                                                                            <xs:element name="aveAmountCode" type="xs:unsignedByte" />
+                                                                            <xs:element name="maxAmount" type="xs:unsignedByte" />
+                                                                            <xs:element name="maxAmountCode" type="xs:unsignedByte" />
+                                                                            <xs:element name="sameAsLastYear" type="xs:boolean" />
+                                                                            <xs:element name="daysOnSite" type="xs:unsignedByte" />
+                                                                            <xs:element name="maxAmtLargestContainer" type="xs:unsignedByte" />
+                                                                            <xs:element name="belowReportingThresholds" type="xs:boolean" />
+                                                                            <xs:element name="confidentialStorageLocs" type="xs:boolean" />
+                                                                            <xs:element name="tradeSecret" type="xs:boolean" />
+                                                                            <xs:element name="lastModified" type="xs:date" />
+                                                                            <xs:element name="storageLocations">
+                                                                                <xs:complexType>
+                                                                                    <xs:sequence>
+                                                                                        <xs:element name="storageLocation">
+                                                                                            <xs:complexType>
+                                                                                                <xs:sequence>
+                                                                                                    <xs:element name="locationDescription" type="xs:string" />
+                                                                                                    <xs:element name="storageType" type="xs:string" />
+                                                                                                    <xs:element name="pressure" type="xs:string" />
+                                                                                                    <xs:element name="temperature" type="xs:string" />
+                                                                                                    <xs:element name="amount">
+                                                                                                        <xs:complexType>
+                                                                                                            <xs:simpleContent>
+                                                                                                                <xs:extension base="xs:unsignedByte">
+                                                                                                                    <xs:attribute name="unit" type="xs:string" use="required" />
+                                                                                                                </xs:extension>
+                                                                                                            </xs:simpleContent>
+                                                                                                        </xs:complexType>
+                                                                                                    </xs:element>
+                                                                                                </xs:sequence>
+                                                                                                <xs:attribute name="recordid" type="xs:string" use="required" />
+                                                                                            </xs:complexType>
+                                                                                        </xs:element>
+                                                                                    </xs:sequence>
+                                                                                </xs:complexType>
+                                                                            </xs:element>
+                                                                        </xs:sequence>
+                                                                        <xs:attribute name="recordid" type="xs:string" use="required" />
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="facilityIds">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element maxOccurs="unbounded" name="facilityId">
+                                                                    <xs:complexType>
+                                                                        <xs:sequence>
+                                                                            <xs:element name="id" type="xs:string" />
+                                                                            <xs:element minOccurs="0" name="description" type="xs:string" />
+                                                                        </xs:sequence>
+                                                                        <xs:attribute name="recordid" type="xs:string" use="required" />
+                                                                        <xs:attribute name="type" type="xs:string" use="required" />
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                                <xs:attribute name="recordid" type="xs:string" use="required" />
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="contacts">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="contact">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="firstName" type="xs:string" />
+                                                    <xs:element name="lastName" type="xs:string" />
+                                                    <xs:element name="title" type="xs:string" />
+                                                    <xs:element name="email" type="xs:string" />
+                                                    <xs:element name="mailingAddress">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="street" type="xs:string" />
+                                                                <xs:element name="city" type="xs:string" />
+                                                                <xs:element name="state" type="xs:string" />
+                                                                <xs:element name="zipcode" type="xs:unsignedInt" />
+                                                                <xs:element name="country" type="xs:string" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="contactTypes">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element maxOccurs="unbounded" name="contactType" type="xs:string" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="phones">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element maxOccurs="unbounded" name="phone">
+                                                                    <xs:complexType>
+                                                                        <xs:sequence>
+                                                                            <xs:element name="phoneNumber" type="xs:string" />
+                                                                            <xs:element name="phoneType" type="xs:string" />
+                                                                        </xs:sequence>
+                                                                        <xs:attribute name="recordid" type="xs:string" use="required" />
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="lastModified" type="xs:date" />
+                                                </xs:sequence>
+                                                <xs:attribute name="recordid" type="xs:string" use="required" />
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="reportyear" type="xs:unsignedShort" use="required" />
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+            <xs:attribute name="version" type="xs:string" use="required" />
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
+```
+</details>
+
+<details>
+  <summary>Eplan XML Schema</summary>
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with Liquid Technologies Online Tools 1.0 (https://www.liquid-technologies.com) -->
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="https://cameo.noaa.gov/epcra_tier2/data_standard/v1" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="epcraTier2Dataset">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="dataset">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="facilities">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="facility">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="facilityName" type="xs:string" />
+                                                    <xs:element name="streetAddress">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="street" type="xs:string" />
+                                                                <xs:element name="city" type="xs:string" />
+                                                                <xs:element name="state" type="xs:string" />
+                                                                <xs:element name="zipcode" type="xs:unsignedShort" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="mailingAddress">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="street" />
+                                                                <xs:element name="city" />
+                                                                <xs:element name="state" />
+                                                                <xs:element name="zipcode" />
+                                                                <xs:element name="country" type="xs:string" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="county" type="xs:string" />
+                                                    <xs:element name="latLong">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="latitude" type="xs:decimal" />
+                                                                <xs:element name="longitude" type="xs:decimal" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="sitePlanAttached" type="xs:boolean" />
+                                                    <xs:element name="siteCoordAbbrevAttached" type="xs:boolean" />
+                                                    <xs:element name="dikeDescriptionAttached" type="xs:boolean" />
+                                                    <xs:element name="facilityInfoSameAsLastYear" type="xs:boolean" />
+                                                    <xs:element name="nameAndTitleOfCertifier" type="xs:string" />
+                                                    <xs:element name="feesTotal" />
+                                                    <xs:element name="dateSigned" type="xs:date" />
+                                                    <xs:element name="manned" type="xs:boolean" />
+                                                    <xs:element name="maxNumOccupants" type="xs:unsignedByte" />
+                                                    <xs:element name="subjectToChemAccidentPrevention" type="xs:boolean" />
+                                                    <xs:element name="subjectToEmergencyPlanning" type="xs:boolean" />
+                                                    <xs:element name="lastModified" type="xs:date" />
+                                                    <xs:element name="contactIds">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element maxOccurs="unbounded" name="contactId">
+                                                                    <xs:complexType>
+                                                                        <xs:simpleContent>
+                                                                            <xs:extension base="xs:string">
+                                                                                <xs:attribute name="linkId" type="xs:string" use="required" />
+                                                                            </xs:extension>
+                                                                        </xs:simpleContent>
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="chemicals">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="chemical">
+                                                                    <xs:complexType>
+                                                                        <xs:sequence>
+                                                                            <xs:element name="chemName" type="xs:string" />
+                                                                            <xs:element name="casNumber" type="xs:unsignedInt" />
+                                                                            <xs:element name="ehs" type="xs:boolean" />
+                                                                            <xs:element name="pure" type="xs:boolean" />
+                                                                            <xs:element name="mixture" type="xs:boolean" />
+                                                                            <xs:element name="solid" type="xs:boolean" />
+                                                                            <xs:element name="liquid" type="xs:boolean" />
+                                                                            <xs:element name="gas" type="xs:boolean" />
+                                                                            <xs:element name="hazards">
+                                                                                <xs:complexType>
+                                                                                    <xs:sequence>
+                                                                                        <xs:element maxOccurs="unbounded" name="hazard">
+                                                                                            <xs:complexType>
+                                                                                                <xs:sequence>
+                                                                                                    <xs:element name="category" type="xs:string" />
+                                                                                                    <xs:element name="value" type="xs:boolean" />
+                                                                                                </xs:sequence>
+                                                                                            </xs:complexType>
+                                                                                        </xs:element>
+                                                                                    </xs:sequence>
+                                                                                </xs:complexType>
+                                                                            </xs:element>
+                                                                            <xs:element name="aveAmount" type="xs:decimal" />
+                                                                            <xs:element name="aveAmountCode" type="xs:unsignedByte" />
+                                                                            <xs:element name="maxAmount" type="xs:decimal" />
+                                                                            <xs:element name="maxAmountCode" type="xs:unsignedByte" />
+                                                                            <xs:element name="sameAsLastYear" type="xs:boolean" />
+                                                                            <xs:element name="daysOnSite" type="xs:unsignedByte" />
+                                                                            <xs:element name="maxAmtLargestContainer" type="xs:decimal" />
+                                                                            <xs:element name="belowReportingThresholds" type="xs:boolean" />
+                                                                            <xs:element name="confidentialStorageLocs" type="xs:boolean" />
+                                                                            <xs:element name="tradeSecret" type="xs:boolean" />
+                                                                            <xs:element name="lastModified" type="xs:date" />
+                                                                            <xs:element name="storageLocations">
+                                                                                <xs:complexType>
+                                                                                    <xs:sequence>
+                                                                                        <xs:element name="storageLocation">
+                                                                                            <xs:complexType>
+                                                                                                <xs:sequence>
+                                                                                                    <xs:element name="locationDescription" type="xs:string" />
+                                                                                                    <xs:element name="storageType" type="xs:string" />
+                                                                                                    <xs:element name="pressure" type="xs:string" />
+                                                                                                    <xs:element name="temperature" type="xs:string" />
+                                                                                                    <xs:element name="amount">
+                                                                                                        <xs:complexType>
+                                                                                                            <xs:simpleContent>
+                                                                                                                <xs:extension base="xs:decimal">
+                                                                                                                    <xs:attribute name="unit" type="xs:string" use="required" />
+                                                                                                                </xs:extension>
+                                                                                                            </xs:simpleContent>
+                                                                                                        </xs:complexType>
+                                                                                                    </xs:element>
+                                                                                                </xs:sequence>
+                                                                                                <xs:attribute name="recordid" type="xs:string" use="required" />
+                                                                                            </xs:complexType>
+                                                                                        </xs:element>
+                                                                                    </xs:sequence>
+                                                                                </xs:complexType>
+                                                                            </xs:element>
+                                                                        </xs:sequence>
+                                                                        <xs:attribute name="recordid" type="xs:string" use="required" />
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="facilityIds">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element maxOccurs="unbounded" name="facilityId">
+                                                                    <xs:complexType>
+                                                                        <xs:sequence>
+                                                                            <xs:element name="id" type="xs:string" />
+                                                                            <xs:element name="description" type="xs:string" />
+                                                                        </xs:sequence>
+                                                                        <xs:attribute name="recordid" type="xs:string" use="required" />
+                                                                        <xs:attribute name="type" type="xs:string" use="required" />
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                                <xs:attribute name="recordid" type="xs:string" use="required" />
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="contacts">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element maxOccurs="unbounded" name="contact">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="firstName" type="xs:string" />
+                                                    <xs:element name="lastName" type="xs:string" />
+                                                    <xs:element name="title" type="xs:string" />
+                                                    <xs:element name="email" type="xs:string" />
+                                                    <xs:element name="mailingAddress">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="street" type="xs:string" />
+                                                                <xs:element name="city" type="xs:string" />
+                                                                <xs:element name="state" type="xs:string" />
+                                                                <xs:element name="zipcode" type="xs:unsignedInt" />
+                                                                <xs:element name="country" type="xs:string" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="contactTypes">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="contactType" type="xs:string" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <xs:element name="lastModified" type="xs:date" />
+                                                    <xs:element name="phones">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element maxOccurs="unbounded" name="phone">
+                                                                    <xs:complexType>
+                                                                        <xs:sequence>
+                                                                            <xs:element name="phoneNumber" type="xs:string" />
+                                                                            <xs:element name="phoneType" type="xs:string" />
+                                                                        </xs:sequence>
+                                                                        <xs:attribute name="recordid" type="xs:string" use="required" />
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                                <xs:attribute name="recordid" type="xs:string" use="required" />
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="reportyear" type="xs:unsignedShort" use="required" />
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+            <xs:attribute name="version" type="xs:string" use="required" />
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
+```
+</details>
+
