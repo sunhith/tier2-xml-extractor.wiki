@@ -1933,3 +1933,72 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 ```
 </details>
 
+<details>
+  <summary>Schema Comparision output</summary>
+
+```xml
+<Element> complexType of tier2 is different from eplan for <Element name= epcraTier2Dataset>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =epcraTier2Dataset>
+<Element> complexType of tier2 is different from eplan for <Element name= dataset>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =dataset>
+<Element> complexType of tier2 is different from eplan for <Element name= contacts>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =contacts>
+<Sequence> Tier2 has an Element maxOccurs as nullbut eplan has an Element maxOccurs as unbounded for <Element name =contact>
+<Element> complexType of tier2 is different from eplan for <Element name= contact>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =contact>
+<Element> complexType of tier2 is different from eplan for <Element name= contactTypes>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =contactTypes>
+<Sequence> Tier2 has an Element maxOccurs as unboundedbut eplan has an Element maxOccurs as null for <Element name =contactType>
+<Element> complexType of tier2 is different from eplan for <Element name= facilities>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =facilities>
+<Element> complexType of tier2 is different from eplan for <Element name= facility>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =facility>
+<ComplexType> Tier2 have an additional elements in <Sequence> :fireDistrict, department, notes
+<Element> complexType of tier2 is different from eplan for <Element name= facilityIds>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =facilityIds>
+<Element> complexType of tier2 is different from eplan for <Element name= facilityId>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =facilityId>
+<Sequence> Tier2 has an Element minOccurs as 0but eplan has an Element minOccurs as null for <Element name =description>
+<Element> complexType of tier2 is different from eplan for <Element name= chemicals>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =chemicals>
+<Element> complexType of tier2 is different from eplan for <Element name= chemical>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =chemical>
+<Element> complexType of tier2 is different from eplan for <Element name= storageLocations>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =storageLocations>
+<Element> complexType of tier2 is different from eplan for <Element name= storageLocation>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =storageLocation>
+<Element> complexType of tier2 is different from eplan for <Element name= amount>
+<ComplexType> tier2 <simpleContent> schema differs from eplan for <Element name =amount>
+<SimpleContent> Tier2 <Extension> differs from eplan
+<SimpleContent> Tier2 has an <Extension base= xs:unsignedByte> but eplan has an <Extension base= xs:decimal>
+<Sequence> Tier2 has an Element type as xs:unsignedByte but eplan has an Element type as xs:decimal for <Element name =maxAmtLargestContainer>
+<Sequence> Tier2 has an Element type as xs:unsignedByte but eplan has an Element type as xs:decimal for <Element name =maxAmount>
+<Sequence> Tier2 has an Element type as xs:unsignedByte but eplan has an Element type as xs:decimal for <Element name =aveAmount>
+<Sequence> Tier2 has an Element type as xs:string but eplan has an Element type as xs:unsignedInt for <Element name =casNumber>
+<Element> complexType of tier2 is different from eplan for <Element name= contactIds>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =contactIds>
+<Sequence> Tier2 has an Element maxOccurs as nullbut eplan has an Element maxOccurs as unbounded for <Element name =contactId>
+<Element> complexType of tier2 is different from eplan for <Element name= mailingAddress>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =mailingAddress>
+<Sequence> Tier2 has an Element type as null but eplan has an Element type as xs:string for <Element name =country>
+
+```
+
+</details>
+
+<details>
+  <summary>XML Data Comparision output</summary>
+
+```xml
+
+<MailingAddress>: Country for tier2 is  but for eplan is USA
+<Facility>: FireDistrict for tier2 is  but for eplan is null
+<Facility>: Department for tier2 is  but for eplan is null
+<Facility>: Notes for tier2 is  but for eplan is null
+<Chemicals> tier2 doesn't have chemicals with CAS numbers: 10476956
+<Chemicals> tier2 have additional chemicals with CAS numbers: 10476-95-6
+
+```
+
+
+</details>
