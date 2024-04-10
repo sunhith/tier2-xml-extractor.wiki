@@ -379,12 +379,6 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 <facilities>
     <facility recordid="FATR2023MJ59GM0C203F">
         <facilityName>Test Facility Addivant USA LLC At Alabama</facilityName>
-        <streetAddress>
-            <street>43300 AL-225</street>
-            <city>Bay Minette</city>
-            <state>AL</state>
-            <zipcode>36507</zipcode>
-        </streetAddress>
         ................
         ................
         ................
@@ -397,12 +391,12 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 <facilities>
     <facility recordid="FATR2023MJ59GM0C203F">
         <facilityName>Test Facility Addivant USA LLC At Alabama</facilityName>
-        <streetAddress>
-            <street>43300 AL-225</street>
-            <city>Bay Minette</city>
-            <state>AL</state>
-            <zipcode>36507</zipcode>
-        </streetAddress>
+        ................
+        ................
+        ................
+    </facility>
+    <facility recordid="FATR2023MJ59GM0C203G">
+        <facilityName>Test Facility Addivant USA LLC At Alabama test</facilityName>
         ................
         ................
         ................
