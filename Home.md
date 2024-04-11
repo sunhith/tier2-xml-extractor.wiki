@@ -776,7 +776,7 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 ```
 </details>
 
-1. Attribute 
+**1. Attribute**
 
 **Tier2 schema**
 
@@ -836,9 +836,9 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 **Output:**
 
 \<Element\> complexType of tier2 is different from eplan for \<Element name= epcraTier2Dataset\> <br>
-\<ComplexType\> tier2 <sequence> schema differs from eplan for \<Element name =epcraTier2Dataset\> <br>
+\<ComplexType\> tier2 \<sequence\> schema differs from eplan for \<Element name =epcraTier2Dataset\> <br>
 \<Element\> complexType of tier2 is different from eplan for \<Element name= dataset\> <br>
-\<ComplexType\> tier2 <sequence> schema differs from eplan for \<Element name =dataset\> <br>
+\<ComplexType\> tier2 \<sequence\> schema differs from eplan for \<Element name =dataset\> <br>
 \<ComplexType\> Tier2 have an additional attributes: reportyear for \<Element name =dataset\> <br>
 \<ComplexType\> Tier2 doesn't have an attributes: year for \<Element name =dataset\>
 
