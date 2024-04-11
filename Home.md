@@ -777,6 +777,7 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 </details>
 
 1. Attribute 
+
 **Tier2 schema**
 
 ```xml
