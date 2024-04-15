@@ -3274,3 +3274,636 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 
 ```
 </details>
+
+# TEST-3 (Year 2022 & 2023)
+
+<details>
+  <summary>Tier2 XML data</summary>
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<epcraTier2Dataset xmlns="https://cameo.noaa.gov/epcra_tier2/data_standard/v1" version="1.0.0">
+	<dataset reportyear="2022">
+		<facilities>
+			<facility recordid="FATR2022MJ1YFW066ZXK">
+				<facilityName>Test Facility At North Carolina</facilityName>
+				<streetAddress>
+					<street>6101 Orr Rd</street>
+					<city>Charlotte</city>
+					<state>NC</state>
+					<zipcode>28213</zipcode>
+				</streetAddress>
+				<mailingAddress>
+					<street></street>
+					<city></city>
+					<state></state>
+					<zipcode></zipcode>
+					<country></country>
+				</mailingAddress>
+				<county>Mecklenburg</county>
+				<fireDistrict></fireDistrict>
+				<latLong>
+					<latitude>35.261563</latitude>
+					<longitude>-80.761277</longitude>
+				</latLong>
+				<department></department>
+				<notes></notes>
+				<sitePlanAttached>false</sitePlanAttached>
+				<siteCoordAbbrevAttached>false</siteCoordAbbrevAttached>
+				<dikeDescriptionAttached>false</dikeDescriptionAttached>
+				<facilityInfoSameAsLastYear>false</facilityInfoSameAsLastYear>
+				<nameAndTitleOfCertifier>Qian</nameAndTitleOfCertifier>
+				<dateSigned>2023-01-02</dateSigned>
+				<feesTotal></feesTotal>
+				<manned>true</manned>
+				<maxNumOccupants>12</maxNumOccupants>
+				<subjectToChemAccidentPrevention>false</subjectToChemAccidentPrevention>
+				<subjectToEmergencyPlanning>false</subjectToEmergencyPlanning>
+				<lastModified>2024-04-01</lastModified>
+				<contactIds>
+					<contactId linkId="CKTR2022MJ1YJU06AZXP">CTTR2022P5EF3C0002KT</contactId>
+				</contactIds>
+				<chemicals>
+					<chemical recordid="CVTR2022MJ1YJX06BZXQ">
+						<chemName>METHACROLEIN DIACETATE</chemName>
+						<casNumber>10476-95-6</casNumber>
+						<ehs>true</ehs>
+						<pure>true</pure>
+						<mixture>false</mixture>
+						<solid>false</solid>
+						<liquid>true</liquid>
+						<gas>false</gas>
+						<hazards>
+							<hazard>
+								<category>Explosive</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Flammable (gases, aerosols, liquids, or solids)</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Oxidizer (liquid, solid or gas)</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Self-reactive</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Pyrophoric (liquid or solid)</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Pyrophoric Gas</category>
+								<value>true</value>
+							</hazard>
+							<hazard>
+								<category>Self-heating</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Organic peroxide</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Corrosive to metal</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Gas under pressure (compressed gas)</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>In contact with water emits flammable gas</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Combustible Dust</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Acute toxicity (any route of exposure)</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Skin corrosion or irritation</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Serious eye damage or eye irritation</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Respiratory or skin sensitization</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Germ cell mutagenicity</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Carcinogenicity</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Reproductive toxicity</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Specific target organ toxicity(single or repeated exposure)</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Aspiration hazard</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Simple Asphyxiant</category>
+								<value>false</value>
+							</hazard>
+							<hazard>
+								<category>Hazard Not Otherwise Classified</category>
+								<value>false</value>
+							</hazard>
+						</hazards>
+						<aveAmount>234</aveAmount>
+						<aveAmountCode>02</aveAmountCode>
+						<maxAmount>234</maxAmount>
+						<maxAmountCode>02</maxAmountCode>
+						<sameAsLastYear>false</sameAsLastYear>
+						<daysOnSite>11</daysOnSite>
+						<maxAmtLargestContainer>234</maxAmtLargestContainer>
+						<belowReportingThresholds>false</belowReportingThresholds>
+						<confidentialStorageLocs>false</confidentialStorageLocs>
+						<tradeSecret>false</tradeSecret>
+						<lastModified>2019-12-15</lastModified>
+						<storageLocations>
+							<storageLocation recordid="CLTR2022MJ1YM106CZXR">
+								<locationDescription>6101 Orr Rd, Charlotte, NC 28213</locationDescription>
+								<storageType>Can</storageType>
+								<pressure>Ambient pressure</pressure>
+								<temperature>Ambient temperature</temperature>
+								<amount unit="pounds">123</amount>
+							</storageLocation>
+						</storageLocations>
+					</chemical>
+				</chemicals>
+				<facilityIds>
+					<facilityId recordid="FDTR2022MJ1YFW067ZXL" type="D-U-N-S">
+						<id>N/A</id>
+					</facilityId>
+					<facilityId recordid="FDTR2022MJ1YFW068ZXM" type="NAICS">
+						<id>111920</id>
+						<description>Cotton Farming</description>
+					</facilityId>
+				</facilityIds>
+			</facility>
+		</facilities>
+		<contacts>
+			<contact recordid="CTTR2022P5EF3C0002KT">
+				<firstName>Wang</firstName>
+				<lastName>Qian</lastName>
+				<title>Manager</title>
+				<email>Qian.Wang@utdallas.edu</email>
+				<mailingAddress>
+					<street>537 Johansen Expy</street>
+					<city>Fairbanks</city>
+					<state>AK</state>
+					<zipcode>99701</zipcode>
+					<country>USA</country>
+				</mailingAddress>
+				<contactTypes>
+					<contactType>Owner / Operator</contactType>
+					<contactType>Emergency Contact</contactType>
+					<contactType>Tier II Information Contact</contactType>
+				</contactTypes>
+				<phones>
+					<phone recordid="PHTR2022P5EF3C0007MW">
+						<phoneNumber>907-451-9900</phoneNumber>
+						<phoneType>Mobile - Cell</phoneType>
+					</phone>
+					<phone recordid="PHTR2022P5EF3C0008MW">
+						<phoneNumber>907-451-9901</phoneNumber>
+						<phoneType>24-hour</phoneType>
+					</phone>
+				</phones>
+				<lastModified>2019-12-19</lastModified>
+			</contact>
+		</contacts>
+	</dataset>
+</epcraTier2Dataset>
+
+```
+</details>
+
+<details>
+  <summary>Eplan XML data</summary>
+
+```xml
+
+```
+</details>
+
+<details>
+  <summary>Tier2 XML Schema</summary>
+
+```xml
+
+```
+</details>
+
+<details>
+  <summary>Eplan XML Schema</summary>
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<epcraTier2Dataset version="1.0.0" xmlns="https://cameo.noaa.gov/epcra_tier2/data_standard/v1">
+    <dataset reportyear="2023">
+        <facilities>
+            <facility recordid="FATR2023SX830X00012C">
+                <facilityName>Test Facility At North Carolina On Dec. 19,2023</facilityName>
+                <streetAddress>
+                    <street>6101 Orr Rd</street>
+                    <city>Charlotte</city>
+                    <state>NC</state>
+                    <zipcode>28213</zipcode>
+                </streetAddress>
+                <mailingAddress>
+                    <street/>
+                    <city/>
+                    <state/>
+                    <zipcode/>
+                    <country>USA</country>
+                </mailingAddress>
+                <county>Mecklenburg</county>
+                <fireDistrict>Asheville Sta 13:23456</fireDistrict>
+                <latLong>
+                    <latitude>35.261563</latitude>
+                    <longitude>-80.761277</longitude>
+                </latLong>
+                <department>test department</department>
+                <notes>test date for t2s 2023 on Dec. 19,2023</notes>
+                <sitePlanAttached>false</sitePlanAttached>
+                <siteCoordAbbrevAttached>false</siteCoordAbbrevAttached>
+                <dikeDescriptionAttached>false</dikeDescriptionAttached>
+                <facilityInfoSameAsLastYear>false</facilityInfoSameAsLastYear>
+                <nameAndTitleOfCertifier>Qian</nameAndTitleOfCertifier>
+                <dateSigned>2023-12-19</dateSigned>
+                <phone recordid="PHTR2023SX830X00012E">
+                    <phoneNumber>123456789</phoneNumber>
+                    <phoneType>24-hour</phoneType>
+                </phone>
+                <manned>true</manned>
+                <maxNumOccupants>12</maxNumOccupants>
+                <subjectToChemAccidentPrevention>false</subjectToChemAccidentPrevention>
+                <subjectToEmergencyPlanning>false</subjectToEmergencyPlanning>
+                <stateFields>
+                    <stateField required="true">
+                        <label>Company Name</label>
+                        <t2sFieldname>State02Text</t2sFieldname>
+                        <data>Test Facility At North Carolina</data>
+                    </stateField>
+                    <stateField required="true">
+                        <label>Facility Type</label>
+                        <t2sFieldname>State03Text</t2sFieldname>
+                        <data>Agricultural (Industrial/Commercial)</data>
+                    </stateField>
+                    <stateField required="false">
+                        <label>For EPCRA Section 302 Planners: Facility floor plans attached as a site plan</label>
+                        <t2sFieldname>State01Checkbox</t2sFieldname>
+                        <data>false</data>
+                    </stateField>
+                    <stateField required="false">
+                        <label>Are you regulated under the Department of Homeland Security CFATS program?</label>
+                        <t2sFieldname>State01Number</t2sFieldname>
+                        <data>0</data>
+                    </stateField>
+                    <stateField required="true">
+                        <label>Are you regulated under the EPA Risk Management Program (RMP)?</label>
+                        <t2sFieldname>State02Number</t2sFieldname>
+                        <data>0</data>
+                    </stateField>
+                    <stateField required="true">
+                        <label>Are you regulated under the OSHA Process Safety Management program?</label>
+                        <t2sFieldname>State03Number</t2sFieldname>
+                        <data>0</data>
+                    </stateField>
+                    <stateField required="true">
+                        <label>Are you regulated under the EPA Toxics Release Inventory (TRI) program?</label>
+                        <t2sFieldname>State04Number</t2sFieldname>
+                        <data>0</data>
+                    </stateField>
+                    <stateField required="true">
+                        <label>Are you regulated under the Resource Conservation and Recovery Act (RCRA) as a generator of hazardous waste?</label>
+                        <t2sFieldname>State01Text</t2sFieldname>
+                        <data>No</data>
+                    </stateField>
+                    <stateField required="false">
+                        <label>RCRA hazardous waste contingency plan and/or quick guide attached</label>
+                        <t2sFieldname>State02Checkbox</t2sFieldname>
+                        <data>false</data>
+                    </stateField>
+                    <stateField required="false">
+                        <label>RCRA Site ID Number</label>
+                        <t2sFieldname>State04Text</t2sFieldname>
+                        <data/>
+                    </stateField>
+                    <stateField required="false">
+                        <label>Name of Nearest Hazardous Materials Response Team</label>
+                        <t2sFieldname>State05Text</t2sFieldname>
+                        <data>test nearest Hazardous Materials Response Team</data>
+                    </stateField>
+                    <stateField required="false">
+                        <label>24-Hour Phone Number for Team</label>
+                        <t2sFieldname>State06Text</t2sFieldname>
+                        <data>123456789</data>
+                    </stateField>
+                    <stateField required="false">
+                        <label>City Where Team is Located </label>
+                        <t2sFieldname>State07Text</t2sFieldname>
+                        <data>Test city</data>
+                    </stateField>
+                    <stateField required="false">
+                        <label>Is your facility deregistered?</label>
+                        <t2sFieldname>State08Text</t2sFieldname>
+                        <data>No</data>
+                    </stateField>
+                    <stateField required="false">
+                        <label>Last Date All Hazardous Substances Were Onsite</label>
+                        <t2sFieldname>State01Date</t2sFieldname>
+                        <data/>
+                    </stateField>
+                </stateFields>
+                <lastModified>2023-12-19</lastModified>
+                <contactIds>
+                    <contactId linkId="CKTR2023SX830X00012U">CTTR2023SX830X00012U</contactId>
+                </contactIds>
+                <chemicals>
+                    <chemical recordid="CVTR2023SX830X00012X">
+                        <chemName>METHACROLEIN DIACETATE</chemName>
+                        <casNumber>10476956</casNumber>
+                        <ehs>true</ehs>
+                        <pure>true</pure>
+                        <mixture>false</mixture>
+                        <solid>false</solid>
+                        <liquid>true</liquid>
+                        <gas>false</gas>
+                        <hazards>
+                            <hazard>
+                                <category>Explosive</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Flammable (gases, aerosols, liquids, or solids)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Oxidizer (liquid, solid or gas)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Self-reactive</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Pyrophoric (liquid or solid)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Pyrophoric Gas</category>
+                                <value>true</value>
+                            </hazard>
+                            <hazard>
+                                <category>Self-heating</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Organic peroxide</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Corrosive to metal</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Gas under pressure (compressed gas)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>In contact with water emits flammable gas</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Combustible Dust</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Acute toxicity (any route of exposure)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Skin corrosion or irritation</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Serious eye damage or eye irritation</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Respiratory or skin sensitization</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Germ cell mutagenicity</category>
+                                <value>true</value>
+                            </hazard>
+                            <hazard>
+                                <category>Carcinogenicity</category>
+                                <value>true</value>
+                            </hazard>
+                            <hazard>
+                                <category>Reproductive toxicity</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Specific target organ toxicity(single or repeated exposure)</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Aspiration hazard</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Simple Asphyxiant</category>
+                                <value>false</value>
+                            </hazard>
+                            <hazard>
+                                <category>Hazard Not Otherwise Classified</category>
+                                <value>false</value>
+                            </hazard>
+                        </hazards>
+                        <aveAmount>234.0</aveAmount>
+                        <aveAmountCode>02</aveAmountCode>
+                        <maxAmount>234.0</maxAmount>
+                        <maxAmountCode>02</maxAmountCode>
+                        <sameAsLastYear>false</sameAsLastYear>
+                        <daysOnSite>11</daysOnSite>
+                        <maxAmtLargestContainer>234.0</maxAmtLargestContainer>
+                        <belowReportingThresholds>true</belowReportingThresholds>
+                        <confidentialStorageLocs>false</confidentialStorageLocs>
+                        <tradeSecret>false</tradeSecret>
+                        <stateFields>
+                            <stateField required="true">
+                                <label>Frequency of Shipments</label>
+                                <t2sFieldname>State03Text</t2sFieldname>
+                                <data>Monthly</data>
+                            </stateField>
+                            <stateField required="true">
+                                <label>Ships via Highway</label>
+                                <t2sFieldname>State01Checkbox</t2sFieldname>
+                                <data>true</data>
+                            </stateField>
+                            <stateField required="false">
+                                <label>Truck Trailers Kept for Over 48 hours</label>
+                                <t2sFieldname>State01Text</t2sFieldname>
+                                <data>Yes</data>
+                            </stateField>
+                            <stateField required="true">
+                                <label>Ships via Rail</label>
+                                <t2sFieldname>State02Checkbox</t2sFieldname>
+                                <data>true</data>
+                            </stateField>
+                            <stateField required="false">
+                                <label>Rail Cars Kept for Over 48 hours</label>
+                                <t2sFieldname>State02Text</t2sFieldname>
+                                <data>Yes</data>
+                            </stateField>
+                            <stateField required="true">
+                                <label>Ships via Ship or Barge</label>
+                                <t2sFieldname>State03Checkbox</t2sFieldname>
+                                <data>true</data>
+                            </stateField>
+                            <stateField required="true">
+                                <label>Ships via Other Shipment Mode</label>
+                                <t2sFieldname>State04Checkbox</t2sFieldname>
+                                <data>true</data>
+                            </stateField>
+                        </stateFields>
+                        <lastModified>2023-12-19</lastModified>
+                        <storageLocations>
+                            <storageLocation recordid="CLTR2023SX830X00012Z">
+                                <locationDescription>6101 Orr Rd, Charlotte, NC 28213</locationDescription>
+                                <storageType>Can</storageType>
+                                <pressure>Ambient pressure</pressure>
+                                <temperature>Ambient temperature</temperature>
+                                <amount unit="pounds">123.0</amount>
+                            </storageLocation>
+                        </storageLocations>
+                    </chemical>
+                </chemicals>
+                <facilityIds>
+                    <facilityId recordid="FDTR2023SX830X000129" type="D-U-N-S">
+                        <id>N/A</id>
+                        <description>test description</description>
+                    </facilityId>
+                    <facilityId recordid="FDTR2023SX830X000229" type="NAICS">
+                        <id>111920</id>
+                        <description>Cotton Farming</description>
+                    </facilityId>
+                </facilityIds>
+            </facility>
+        </facilities>
+        <contacts>
+            <contact recordid="CTTR2023SX830X00012U">
+                <firstName>Wang</firstName>
+                <lastName>Qian</lastName>
+                <title>Manager</title>
+                <email>Qian.Wang@utdallas.edu</email>
+                <mailingAddress>
+                    <street>537 Johansen Expy</street>
+                    <city>Fairbanks</city>
+                    <state>AK</state>
+                    <zipcode>99701</zipcode>
+                    <country>USA</country>
+                </mailingAddress>
+                <contactTypes>
+                    <contactType>Tier II Information Contact</contactType>
+                    <contactType>Owner / Operator</contactType>
+                    <contactType>Emergency Contact</contactType>
+                </contactTypes>
+                <lastModified>2023-12-19</lastModified>
+                <phones>
+                    <phone recordid="PHTR2023SX830X00023D">
+                        <phoneNumber>907-451-9900</phoneNumber>
+                        <phoneType>Mobile - Cell</phoneType>
+                    </phone>
+                    <phone recordid="PHTR2023SX830X00033D">
+                        <phoneNumber>907-451-9901</phoneNumber>
+                        <phoneType>24-hour</phoneType>
+                    </phone>
+                </phones>
+            </contact>
+        </contacts>
+    </dataset>
+</epcraTier2Dataset>
+
+```
+</details>
+
+<details>
+  <summary>Schema Comparision Output</summary>
+
+```xml
+<Element> complexType of tier2 is different from eplan for <Element name= epcraTier2Dataset>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =epcraTier2Dataset>
+<Element> complexType of tier2 is different from eplan for <Element name= dataset>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =dataset>
+<Element> complexType of tier2 is different from eplan for <Element name= facilities>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =facilities>
+<Element> complexType of tier2 is different from eplan for <Element name= facility>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =facility>
+<ComplexType> Tier2 have an additional elements in <Sequence> :feesTotal
+<ComplexType> Tier2 doesn't have an elements in <Sequence> :phone, stateFields
+<Element> complexType of tier2 is different from eplan for <Element name= facilityIds>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =facilityIds>
+<Element> complexType of tier2 is different from eplan for <Element name= facilityId>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =facilityId>
+<Sequence> Tier2 has an Element minOccurs as 0but eplan has an Element minOccurs as null for <Element name =description>
+<Element> complexType of tier2 is different from eplan for <Element name= chemicals>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =chemicals>
+<Element> complexType of tier2 is different from eplan for <Element name= chemical>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =chemical>
+<ComplexType> Tier2 doesn't have an elements in <Sequence> :stateFields
+<Element> complexType of tier2 is different from eplan for <Element name= storageLocations>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =storageLocations>
+<Element> complexType of tier2 is different from eplan for <Element name= storageLocation>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =storageLocation>
+<Element> complexType of tier2 is different from eplan for <Element name= amount>
+<ComplexType> tier2 <simpleContent> schema differs from eplan for <Element name =amount>
+<SimpleContent> Tier2 <Extension> differs from eplan
+<SimpleContent> Tier2 has an <Extension base= xs:unsignedByte> but eplan has an <Extension base= xs:decimal>
+<Sequence> Tier2 has an Element type as xs:unsignedByte but eplan has an Element type as xs:decimal for <Element name =maxAmtLargestContainer>
+<Sequence> Tier2 has an Element type as xs:unsignedByte but eplan has an Element type as xs:decimal for <Element name =maxAmount>
+<Sequence> Tier2 has an Element type as xs:unsignedByte but eplan has an Element type as xs:decimal for <Element name =aveAmount>
+<Sequence> Tier2 has an Element type as xs:string but eplan has an Element type as xs:unsignedInt for <Element name =casNumber>
+<Sequence> Tier2 has an Element type as null but eplan has an Element type as xs:string for <Element name =notes>
+<Sequence> Tier2 has an Element type as null but eplan has an Element type as xs:string for <Element name =department>
+<Sequence> Tier2 has an Element type as null but eplan has an Element type as xs:string for <Element name =fireDistrict>
+<Element> complexType of tier2 is different from eplan for <Element name= mailingAddress>
+<ComplexType> tier2 <sequence> schema differs from eplan for <Element name =mailingAddress>
+<Sequence> Tier2 has an Element type as null but eplan has an Element type as xs:string for <Element name =country>
+
+```
+</details>
+
+<details>
+  <summary>XML Data Comparision Output</summary>
+
+```xml
+<Facilities> tier2 doesn't have facility names:Test Facility At North Carolina On Dec. 19,2023
+<Facilities> tier2 have additional facility names: Test Facility At North Carolina
+<Dataset>: Reportyear for tier2 is 2022 but for eplan is 2023
+
+```
+</details>
