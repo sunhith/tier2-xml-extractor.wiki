@@ -5612,3 +5612,58 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 ```
 </details>
 
+# Ignore Properties Feature
+
+<details>
+  <summary>Tier2 XML data</summary>
+
+```xml
+<epcraTier2Dataset version="1.0.0" xmlns="https://cameo.noaa.gov/epcra_tier2/data_standard/v1">
+    <dataset reportyear="2022">
+        <facilities>
+            <facility recordid="FATR2022S354HF0001YU">
+                <facilityName>Comcast Cable Communications Management, LLC (FEIN:23-2837543-TS)-50 Marco Lake Drive</facilityName>
+                <dateSigned>2023-01-18</dateSigned>
+                ...................................
+                ...................................
+            </facility>
+        </facilities>
+        .........................
+        .........................
+    </dataset>
+</epcraTier2Dataset>
+
+```
+</details>
+
+<details>
+  <summary>Eplan XML data</summary>
+
+```xml
+<epcraTier2Dataset version="1.0.0" xmlns="https://cameo.noaa.gov/epcra_tier2/data_standard/v1">
+    <dataset reportyear="2022">
+        <facilities>
+            <facility recordid="FATR2022S354HF0001YU">
+                <facilityName>Comcast Cable Communications Management, LLC (FEIN:23-2837543-TS)-50 Marco Lake Drive</facilityName>
+                <dateSigned>2023-01-17</dateSigned>
+                ...................................
+                ...................................
+            </facility>
+        </facilities>
+        .........................
+        .........................
+    </dataset>
+</epcraTier2Dataset>
+
+```
+</details>
+
+<details>
+  <summary>Compare Data Output</summary>
+
+```xml
+<Facility>: DateSigned for tier2 is Wed Jan 18 00:00:00 CST 2023 but for eplan is Tue Jan 17 00:00:00 CST 2023
+
+```
+</details>
+
