@@ -5667,3 +5667,4 @@ First we start with comparing two schema files(Tier2 & Eplan schema), if both sc
 ```
 </details>
 
+We can ignore Attributes be setting in IgnoreAttributes Enum class -  **Facility(new HashSet<>(Set.of("DateSigned","lastModified","FacilityIds","recordid","ContactIds")))**
